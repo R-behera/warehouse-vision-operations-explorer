@@ -1,0 +1,70 @@
+{
+  "slug": "warehouse-vision-operations-explorer",
+  "title": "Warehouse Vision Operations Explorer",
+  "industry": "computer vision operations",
+  "problem": "Operations teams need exploratory tools that convert spatial and visual data into warehouse and field decisions.",
+  "audience": "computer vision operations",
+  "upstream": "facebookresearch/projectaria_tools",
+  "upstream_url": "https://github.com/facebookresearch/projectaria_tools",
+  "upstream_description": "projectaria_tools is an C++/Python open-source toolkit to interact with Project Aria data. ",
+  "upstream_stars": 761,
+  "upstream_updated_at": "2026-04-22T00:57:43Z",
+  "theme": {
+    "bg": "#0f0c07",
+    "surface": "#1f1811",
+    "ink": "#fff8ef",
+    "muted": "#cab59a",
+    "accent": "#ffb15e",
+    "accent2": "#7ef7d0"
+  },
+  "scene": "neural-ribbon",
+  "kpis": [
+    {
+      "label": "Upstream maturity",
+      "value": "761",
+      "note": "GitHub stars on the source project"
+    },
+    {
+      "label": "Open issue signals",
+      "value": "3",
+      "note": "Sampled open issues informing this derivative"
+    },
+    {
+      "label": "Open PR signals",
+      "value": "3",
+      "note": "Sampled pull requests informing likely improvements"
+    }
+  ],
+  "signals": [
+    {
+      "name": "Operator fit",
+      "status": "strong",
+      "detail": "Operations teams need exploratory tools that convert spatial and visual data into warehouse and field decisions."
+    },
+    {
+      "name": "Source maturity",
+      "status": "strong",
+      "detail": "projectaria_tools is an C++/Python open-source toolkit to interact with Project Aria data. "
+    },
+    {
+      "name": "Delivery posture",
+      "status": "ready",
+      "detail": "FastAPI app, Docker, CI, and GitHub Pages landing page generated"
+    }
+  ],
+  "cards": [
+    {
+      "title": "Source review",
+      "body": "This repo is based on a live upstream with current issue and pull request activity, not a stale example."
+    },
+    {
+      "title": "Meaningful workflow",
+      "body": "The interface is framed around a real operator and decision point rather than a generic model demo."
+    },
+    {
+      "title": "Production path",
+      "body": "Containerization, CI, smoke tests, and GitHub Pages support are included from the start."
+    }
+  ],
+  "pages_url": "https://r-behera.github.io/warehouse-vision-operations-explorer/"
+}
